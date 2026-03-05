@@ -2,9 +2,9 @@
 Jasmine Beale
 3/4/26
 Requierments:
-1.Create 3 variables.
-2.Assign variables with 15 and 375.
-3.Divide the two variables and store it in the 3rd variable.
+1. Store the total number of surveyed customers (16500).
+2. Calculate the number of customers who purchase one or more energy drinks (15%).
+3. Calculate the number of those customers who prefer citrus flavored energy drinks (58%).
 4.Display factors and the sum to the console
 */
 
